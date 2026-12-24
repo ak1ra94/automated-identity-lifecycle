@@ -1,5 +1,7 @@
 # Automated Identity Lifecycle (IAM JML & Access Audit)
 
+[![Read in English](https://img.shields.io/badge/PT--BR-Switch%20to%20EN--US-1f6feb?style=flat-square)](README.en.md)
+
 Automação do ciclo de vida de identidades (**JML — Joiner, Mover, Leaver**) e auditoria **Read-Only** de governança de acessos em **Active Directory** utilizando **PowerShell**.
 
 Projeto desenvolvido e validado em laboratório **Windows Server 2025** (`DC01`, domínio `corp.lab`), com foco em reduzir erros manuais de provisionamento, impedir **Privilege Creep**, fazer cumprir **RBAC** e **SoD (Segregation of Duties)**, preservar rastreabilidade por chamado e detectar **Configuration Drift** de forma reproduzível.
@@ -30,7 +32,8 @@ Este repositório consolida 4 scripts PowerShell modulares que aplicam esses con
 
 ```text
 automated-identity-lifecycle/
-├── README.md                                 # Documentação principal do projeto
+├── README.md                                 # Documentação principal do projeto (PT-BR)
+├── README.en.md                              # English version of the project documentation (EN-US)
 ├── .gitignore                                # Política DevSecOps (default-deny para CSVs + fail-safe de segredos)
 ├── scripts/
 │   ├── provisionar-usuarios.ps1              # Joiner: provisionamento em lote via CSV com idempotência e fail-safe
