@@ -1,0 +1,70 @@
+# ==============================================================================
+# 1. Politica de CSV (Default-Deny com Allowlist para arquivos sanitizados)
+# ==============================================================================
+*.csv
+!data/*.csv
+!evidence/*.csv
+
+# ==============================================================================
+# 2. Logs brutos, PowerShell transcripts e dumps do Active Directory
+# ==============================================================================
+*.log
+logs/
+transcripts/
+*transcript*.txt
+raw/
+exports/
+*.evtx
+*.etl
+*.dmp
+*.dit
+*.ldf
+*.ldif
+
+# ==============================================================================
+# 3. Arquivos temporarios, backups, SO e configuracoes locais de IDE
+# ==============================================================================
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.swp
+~$*
+tmp/
+temp/
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+.DS_Store
+.vscode/
+.idea/
+*.code-workspace
+
+# ==============================================================================
+# 4. Fail-Safe de Seguranca: Credenciais, Segredos, Chaves e Exports Brutos
+#    (Mantido por ultimo para prevalecer sobre qualquer allowlist acima)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+
+*.clixml
+*.pfx
+*.p12
+*.key
+*.pem
+*.cer
+*.crt
+*.der
+*.jks
+*.ppk
+*.kdbx
+
+*cred*
+*secret*
+*password*
+*passwd*
+*token*
+*_raw.*
+*_bruto.*

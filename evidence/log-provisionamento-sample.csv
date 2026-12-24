@@ -1,0 +1,4 @@
+﻿"DataHora","Login","Departamento","Status","Detalhes"
+"2026-12-21 05:28:39","aragorn.elessar","TI","Pulado","Usuario ja existente no AD"
+"2026-12-21 05:29:31","legolas.greenleaf","TI","Criado","Conta criada em OU=TI,OU=Users,OU=Corp,DC=corp,DC=lab e adicionada ao grupo GG_HelpDesk"
+"2026-12-21 05:29:33","gimli.gloin","Marketing","Erro","Departamento 'Marketing' nao mapeado na politica de IAM."

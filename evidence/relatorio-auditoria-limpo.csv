@@ -1,0 +1,8 @@
+﻿"DataAuditoria","SamAccountName","Nome","Departamento","Ativo","QtdGrupos","Grupos","StatusAuditoria","Description","SID"
+"2026-12-23 18:12:10","frodo.baggins","Frodo Baggins","Financeiro","True","1","GG_Financeiro","OK",,"S-1-5-21-3308513407-3500637635-2985195617-1104"
+"2026-12-23 18:12:10","arwen.undomiel","Arwen Undomiel","Financeiro","True","1","GG_Financeiro","OK",,"S-1-5-21-3308513407-3500637635-2985195617-1112"
+"2026-12-23 18:12:10","legolas.greenleaf","Legolas Greenleaf","Financeiro","False","0","Nenhum","OK","Desligado em 22/12/2026 - Chamado INC-2026-0205","S-1-5-21-3308513407-3500637635-2985195617-1113"
+"2026-12-23 18:12:10","samwise.gamgee","Samwise Gamgee","TI","True","1","GG_HelpDesk","OK",,"S-1-5-21-3308513407-3500637635-2985195617-1105"
+"2026-12-23 18:12:10","merry.brandybuck","Meriadoc Brandybuck","TI","True","1","GG_HelpDesk","OK",,"S-1-5-21-3308513407-3500637635-2985195617-1109"
+"2026-12-23 18:12:10","pippin.took","Peregrin Took","TI","False","0","Nenhum","OK","Desligado em 18/12/2026 - Chamado Leaver","S-1-5-21-3308513407-3500637635-2985195617-1110"
+"2026-12-23 18:12:10","aragorn.elessar","Aragorn Elessar","TI","True","1","GG_HelpDesk","OK",,"S-1-5-21-3308513407-3500637635-2985195617-1111"
