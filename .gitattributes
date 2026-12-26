@@ -1,0 +1,11 @@
+# Normalizacao de fim de linha entre Windows (DC01) e GitHub
+* text=auto
+
+# Scripts PowerShell em CRLF (padrao Windows)
+*.ps1 text eol=crlf
+
+# Documentacao e arquivos de controle Git em LF
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf
