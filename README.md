@@ -48,7 +48,9 @@ automated-identity-lifecycle/
 │   ├── log-leaver-sample.csv                 # Evidência real do Leaver (Desligado com SID e Erro controlado)
 │   ├── relatorio-auditoria-alertas.csv       # Evidência da auditoria detectando desvios (SoD e Leaver com grupo)
 │   └── relatorio-auditoria-limpo.csv         # Evidência pós-remediação com 7/7 identidades em conformidade (OK)
-└── docs/                                     # Documentação técnica detalhada (jml-workflow.md e audit-rules.md — em elaboração)
+└── docs/
+    ├── jml-workflow.md                       # Fluxo operacional JML, controles RBAC e contrato de dados CSV
+    └── audit-rules.md                        # Regras da auditoria Read-Only, precedência de alertas e validação
 ```
 
 ---
@@ -103,3 +105,10 @@ O script [`scripts/auditar-identidades.ps1`](scripts/auditar-identidades.ps1) fo
 - **Rastreabilidade por chamado e SID:** operações de Mover e Leaver exigem parâmetro obrigatório `-Chamado`, atualizam o atributo `Description` no AD e preservam o **SID** em desligamentos (desabilitação em vez de exclusão).
 - **Auditoria não destrutiva:** a verificação de conformidade é estritamente **Read-Only**, separando a etapa de detecção da etapa de remediação.
 - **Higiene de repositório (`.gitignore` DevSecOps):** política **default-deny** bloqueando `*.csv` globalmente com **allowlist** restrita a `!data/*.csv` e `!evidence/*.csv`, além de bloqueio de logs brutos, PowerShell transcripts, dumps de AD e uma camada final **fail-safe** para `.env`, `*.clixml`, chaves/certificados (`*.pfx`, `*.key`, `*.pem`) e nomes sensíveis (`*cred*`, `*secret*`, `*password*`, `*token*`, `*_raw.*`, `*_bruto.*`).
+
+---
+
+## Documentação Complementar
+
+- [Fluxo Operacional JML (`docs/jml-workflow.md`)](docs/jml-workflow.md) — detalhamento do ciclo Joiner, Mover e Leaver, diagrama decisório, controles de segurança e contrato de colunas CSV.
+- [Regras de Auditoria e Governança (`docs/audit-rules.md`)](docs/audit-rules.md) — princípio **Read-Only**, critérios de detecção de desvios, tratamento técnico de exportação CSV e validação empírica.

@@ -48,7 +48,9 @@ automated-identity-lifecycle/
 │   ├── log-leaver-sample.csv                 # Real Leaver evidence (Desligado with SID and controlled Erro)
 │   ├── relatorio-auditoria-alertas.csv       # Audit evidence detecting drift (SoD and Leaver with group)
 │   └── relatorio-auditoria-limpo.csv         # Post-remediation evidence with 7/7 compliant identities (OK)
-└── docs/                                     # Detailed technical docs (jml-workflow.md & audit-rules.md — upcoming)
+└── docs/
+    ├── jml-workflow.md                       # JML operational workflow, RBAC controls, and CSV data contract
+    └── audit-rules.md                        # Read-Only audit rules, anomaly detection, and validation cycle
 ```
 
 ---
@@ -103,3 +105,10 @@ From the input batch [`data/exemplo-lote-joiner.csv`](data/exemplo-lote-joiner.c
 - **Ticket and SID traceability:** Mover and Leaver operations require a mandatory `-Chamado` parameter, update the AD `Description` attribute, and preserve the **SID** during offboarding (disablement instead of deletion).
 - **Non-destructive auditing:** compliance verification is strictly **Read-Only**, separating drift detection from remediation.
 - **Repository hygiene (DevSecOps `.gitignore`):** **default-deny** policy blocking `*.csv` globally with an explicit **allowlist** restricted to `!data/*.csv` and `!evidence/*.csv`, blocking raw logs, PowerShell transcripts, and AD dumps, plus a final **fail-safe** layer for `.env`, `*.clixml`, keys/certificates (`*.pfx`, `*.key`, `*.pem`), and sensitive patterns (`*cred*`, `*secret*`, `*password*`, `*token*`, `*_raw.*`, `*_bruto.*`).
+
+---
+
+## Additional Documentation
+
+- [JML Operational Workflow (`docs/jml-workflow.md`)](docs/jml-workflow.md) — Joiner, Mover, and Leaver lifecycle details, decision flowchart, security controls, and CSV data contract *(PT-BR)*.
+- [Audit and Governance Rules (`docs/audit-rules.md`)](docs/audit-rules.md) — **Read-Only** audit design, anomaly detection rules, CSV serialization handling, and empirical validation *(PT-BR)*.
